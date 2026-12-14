@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "https://www.cricinfo.com/ci/content/story/1567028.html",
+    "title": "Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen",
+    "link": "https://www.cricinfo.com/ci/content/story/1567028.html?ex_cid=OTC-RSS",
+    "image_filename": "tentstory1567028html.jpg",
+    "reel_filename": "tentstory1567028html.mp4"
+  },
+  {
+    "id": "https://www.cricinfo.com/ci/content/story/1566953.html",
+    "title": "Brydon Carse comes in from the cold with Test, ODI squad recalls",
+    "link": "https://www.cricinfo.com/ci/content/story/1566953.html?ex_cid=OTC-RSS",
+    "image_filename": "tentstory1566953html.jpg",
+    "reel_filename": "tentstory1566953html.mp4"
+  }
+]
