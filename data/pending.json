@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "https://www.cricinfo.com/ci/content/story/1567339.html",
+    "title": "How Sonny Baker became the IPL's highest-paid Englishman",
+    "link": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+    "image_filename": "tentstory1567339html.jpg",
+    "reel_filename": "tentstory1567339html.mp4"
+  },
+  {
+    "id": "https://www.cricinfo.com/ci/content/story/1567362.html",
+    "title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
+    "link": "https://www.cricinfo.com/ci/content/story/1567362.html?ex_cid=OTC-RSS",
+    "image_filename": "tentstory1567362html.jpg",
+    "reel_filename": "tentstory1567362html.mp4"
+  }
+]
