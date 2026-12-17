@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "https://www.cricinfo.com/ci/content/story/1567274.html",
+    "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+    "link": "https://www.cricinfo.com/ci/content/story/1567274.html?ex_cid=OTC-RSS",
+    "image_filename": "tentstory1567274html.jpg",
+    "reel_filename": "tentstory1567274html.mp4"
+  },
+  {
+    "id": "https://www.cricinfo.com/ci/content/story/1567288.html",
+    "title": "Surrey sign Kurtis Patterson for County Championship",
+    "link": "https://www.cricinfo.com/ci/content/story/1567288.html?ex_cid=OTC-RSS",
+    "image_filename": "tentstory1567288html.jpg",
+    "reel_filename": "tentstory1567288html.mp4"
+  }
+]
